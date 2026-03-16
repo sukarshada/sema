@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Active & Passive Voice - Grade 10</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #eef4ff, #fdf2f8);
+      color: #1f2937;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    .hero, .section {
+      background: white;
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      margin-bottom: 20px;
+    }
+    h1, h2, h3 { margin-top: 0; }
+    .subtitle {
+      color: #6b7280;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+    .lesson-info {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .info-box {
+      background: #f8fafc;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 14px;
+      font-weight: bold;
+    }
+    .grid {
+      display: grid;
+      gap: 16px;
+    }
+    .grid-2 {
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+    button {
+      border: none;
+      border-radius: 14px;
+      padding: 12px 18px;
+      font-size: 16px;
+      cursor: pointer;
+      background: #4f46e5;
+      color: white;
+      transition: 0.2s ease;
+    }
+    button:hover {
+      opacity: 0.94;
+      transform: translateY(-1px);
+    }
+    .option-btn {
+      width: 100%;
+      text-align: left;
+      background: #f8fafc;
+      color: #111827;
+      border: 1px solid #d1d5db;
+      margin-bottom: 10px;
+    }
+    .option-btn.correct {
+      background: #dcfce7;
+      border-color: #22c55e;
+    }
+    .option-btn.wrong {
+      background: #fee2e2;
+      border-color: #ef4444;
+    }
+    .sentence-card, .rule-card {
+      background: #f8fafc;
+      border: 1px solid #e5e7eb;
+      border-radius: 18px;
+      padding: 16px;
+    }
+    input[type="text"], textarea {
+      width: 100%;
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid #d1d5db;
+      font-size: 16px;
+      margin-top: 10px;
+    }
+    .feedback {
+      margin-top: 10px;
+      font-weight: bold;
+      min-height: 24px;
+    }
+    .correct-text { color: #15803d; }
+    .wrong-text { color: #b91c1c; }
+    .pill {
+      display: inline-block;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: #ede9fe;
+      color: #5b21b6;
+      font-weight: bold;
+      margin-right: 8px;
+      margin-bottom: 8px;
+    }
+    .drag-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 16px 0;
+    }
+    .drag-item {
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: #eff6ff;
+      border: 1px solid #93c5fd;
+      cursor: grab;
+      font-weight: bold;
+    }
+    .drop-zones {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+      margin-top: 10px;
+    }
+    .drop-zone {
+      min-height: 140px;
+      border: 2px dashed #9ca3af;
+      border-radius: 18px;
+      padding: 14px;
+      background: #fcfcfc;
+    }
+    .drop-zone h3 { margin-top: 0; }
+    .dropped {
+      margin-top: 8px;
+      padding: 8px 10px;
+      background: #f3f4f6;
+      border-radius: 10px;
+      border: 1px solid #d1d5db;
+    }
+    .score-box {
+      font-size: 20px;
+      font-weight: bold;
+      background: #fff7ed;
+      border: 1px solid #fdba74;
+      padding: 14px;
+      border-radius: 16px;
+      display: inline-block;
+    }
+    .small {
+      color: #6b7280;
+      font-size: 14px;
+    }
+    .footer-note {
+      text-align: center;
+      color: #6b7280;
+      padding: 20px;
+      font-size: 14px;
+    }
+    @media (max-width: 600px) {
+      .hero, .section { padding: 18px; border-radius: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <h1>Active & Passive Voice</h1>
+      <p class="subtitle">
+        A full one-hour interactive lesson for 10th graders.
+        It includes a warm-up, explanation, transformation practice, quiz, sorting activity, and exit ticket.
+      </p>
+
+      <div class="lesson-info">
+        <div class="info-box">Grade: 10</div>
+        <div class="info-box">Topic: Active & Passive Voice</div>
+        <div class="info-box">Duration: 1 Hour</div>
+        <div class="info-box">Skills: Grammar, Writing, Recognition</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>1. Warm-Up</h2>
+      <p>Read these two sentences and discuss: What is the difference?</p>
+      <div class="grid grid-2">
+        <div class="sentence-card">
+          <span class="pill">Sentence A</span>
+          <p><strong>The chef cooked the meal.</strong></p>
+        </div>
+        <div class="sentence-card">
+          <span class="pill">Sentence B</span>
+          <p><strong>The meal was cooked by the chef.</strong></p>
+        </div>
+      </div>
+      <p class="small">Teacher idea: Ask students which sentence focuses on the doer and which focuses on the action/result.</p>
+    </div>
+
+    <div class="section">
+      <h2>2. Quick Rule</h2>
+      <div class="grid grid-2">
+        <div class="rule-card">
+          <h3>Active Voice</h3>
+          <p>The subject does the action.</p>
+          <p><strong>Subject + Verb + Object</strong></p>
+          <p>Example: <strong>The police caught the thief.</strong></p>
+        </div>
+        <div class="rule-card">
+          <h3>Passive Voice</h3>
+          <p>The subject receives the action.</p>
+          <p><strong>Object + be + past participle (+ by + subject)</strong></p>
+          <p>Example: <strong>The thief was caught by the police.</strong></p>
+        </div>
+      </div>
+
+      <div class="rule-card" style="margin-top:16px;">
+        <h3>When do we use the passive?</h3>
+        <ul>
+          <li>When the doer is unknown</li>
+          <li>When the doer is not important</li>
+          <li>When we want to focus on the action or result</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>3. Activity One: Change Active to Passive</h2>
+      <p>Write the passive form of each sentence.</p>
+
+      <div class="sentence-card">
+        <p><strong>1. The students cleaned the classroom.</strong></p>
+        <input type="text" id="t1" placeholder="Write the passive sentence here" />
+        <button onclick="checkTransformation(1)">Check</button>
+        <div class="feedback" id="f1"></div>
+      </div>
+
+      <div class="sentence-card" style="margin-top:14px;">
+        <p><strong>2. Shakespeare wrote Hamlet.</strong></p>
+        <input type="text" id="t2" placeholder="Write the passive sentence here" />
+        <button onclick="checkTransformation(2)">Check</button>
+        <div class="feedback" id="f2"></div>
+      </div>
+
+      <div class="sentence-card" style="margin-top:14px;">
+        <p><strong>3. People speak English all over the world.</strong></p>
+        <input type="text" id="t3" placeholder="Write the passive sentence here" />
+        <button onclick="checkTransformation(3)">Check</button>
+        <div class="feedback" id="f3"></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>4. Activity Two: Multiple Choice Quiz</h2>
+      <p>Choose the correct answer.</p>
+
+      <div class="sentence-card">
+        <p><strong>1. Which sentence is passive?</strong></p>
+        <div id="q1"></div>
+      </div>
+
+      <div class="sentence-card" style="margin-top:14px;">
+        <p><strong>2. Choose the correct passive form:</strong><br>They built the bridge in 1990.</p>
+        <div id="q2"></div>
+      </div>
+
+      <div class="sentence-card" style="margin-top:14px;">
+        <p><strong>3. Why do we use passive voice?</strong></p>
+        <div id="q3"></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>5. Activity Three: Sort the Sentences</h2>
+      <p>Drag each sentence to the correct box: Active or Passive.</p>
+
+      <div class="drag-items" id="dragItems">
+        <div class="drag-item" draggable="true" data-type="active">The teacher explained the lesson.</div>
+        <div class="drag-item" draggable="true" data-type="passive">The lesson was explained by the teacher.</div>
+        <div class="drag-item" draggable="true" data-type="active">My mother made a cake.</div>
+        <div class="drag-item" draggable="true" data-type="passive">A cake was made by my mother.</div>
+        <div class="drag-item" draggable="true" data-type="passive">The window was broken.</div>
+        <div class="drag-item" draggable="true" data-type="active">Someone broke the window.</div>
+      </div>
+
+      <div class="drop-zones">
+        <div class="drop-zone" id="activeZone" data-zone="active">
+          <h3>Active</h3>
+        </div>
+        <div class="drop-zone" id="passiveZone" data-zone="passive">
+          <h3>Passive</h3>
+        </div>
+      </div>
+
+      <button style="margin-top:16px;" onclick="checkSorting()">Check Sorting</button>
+      <div class="feedback" id="sortFeedback"></div>
+    </div>
+
+    <div class="section">
+      <h2>6. Exit Ticket</h2>
+      <p>Answer this final question:</p>
+      <div class="sentence-card">
+        <p><strong>Turn this sentence into the passive:</strong><br>“The company will launch a new product.”</p>
+        <textarea id="exitAnswer" rows="3" placeholder="Write your answer here"></textarea>
+        <button onclick="checkExit()">Submit Exit Ticket</button>
+        <div class="feedback" id="exitFeedback"></div>
+      </div>
+
+      <div style="margin-top:18px;">
+        <div class="score-box">Total Score: <span id="totalScore">0</span></div>
+      </div>
+    </div>
+
+    <div class="footer-note">
+      Built as a one-file GitHub lesson page for a 10th grade English class.
+    </div>
+  </div>
+
+  <script>
+    let totalScore = 0;
+
+    function updateScore(points) {
+      totalScore += points;
+      document.getElementById("totalScore").textContent = totalScore;
+    }
+
+    function normalize(text) {
+      return text.toLowerCase().replace(/[.?!]/g, "").replace(/\s+/g, " ").trim();
+    }
+
+    function checkTransformation(num) {
+      const answers = {
+        1: [
+          "the classroom was cleaned by the students",
+          "the classroom was cleaned"
+        ],
+        2: [
+          "hamlet was written by shakespeare",
+          "hamlet was written"
+        ],
+        3: [
+          "english is spoken all over the world"
+        ]
+      };
+
+      const input = document.getElementById("t" + num).value;
+      const feedback = document.getElementById("f" + num);
+      const user = normalize(input);
+
+      if (answers[num].includes(user)) {
+        feedback.textContent = "Correct!";
+        feedback.className = "feedback correct-text";
+        if (!feedback.dataset.done) {
+          updateScore(1);
+          feedback.dataset.done = "yes";
+        }
+      } else {
+        feedback.textContent = "Try again.";
+        feedback.className = "feedback wrong-text";
+      }
+    }
+
+    function renderMCQ(containerId, questionData) {
+      const container = document.getElementById(containerId);
+      questionData.options.forEach((opt, index) => {
+        const btn = document.createElement("button");
+        btn.className = "option-btn";
+        btn.textContent = opt;
+        btn.onclick = () => {
+          if (container.dataset.answered) return;
+          container.dataset.answered = "yes";
+
+          const buttons = container.querySelectorAll("button");
+          buttons[questionData.correct].classList.add("correct");
+
+          if (index === questionData.correct) {
+            btn.classList.add("correct");
+            updateScore(1);
+          } else {
+            btn.classList.add("wrong");
+          }
+        };
+        container.appendChild(btn);
+      });
+    }
+
+    renderMCQ("q1", {
+      options: [
+        "The dog chased the cat.",
+        "The cat was chased by the dog.",
+        "The cat chased the dog."
+      ],
+      correct: 1
+    });
+
+    renderMCQ("q2", {
+      options: [
+        "The bridge was built in 1990.",
+        "The bridge built in 1990.",
+        "The bridge is built in 1990."
+      ],
+      correct: 0
+    });
+
+    renderMCQ("q3", {
+      options: [
+        "To focus on the action or result",
+        "To make every sentence longer",
+        "To avoid using verbs"
+      ],
+      correct: 0
+    });
+
+    let draggedItem = null;
+
+    document.querySelectorAll(".drag-item").forEach(item => {
+      item.addEventListener("dragstart", () => {
+        draggedItem = item;
+      });
+    });
+
+    document.querySelectorAll(".drop-zone").forEach(zone => {
+      zone.addEventListener("dragover", e => {
+        e.preventDefault();
+      });
+
+      zone.addEventListener("drop", e => {
+        e.preventDefault();
+        if (draggedItem) {
+          const clone = draggedItem.cloneNode(true);
+          clone.classList.add("dropped");
+          clone.setAttribute("draggable", "false");
+          clone.dataset.type = draggedItem.dataset.type;
+          zone.appendChild(clone);
+          draggedItem.remove();
+          draggedItem = null;
+        }
+      });
+    });
+
+    function checkSorting() {
+      const activeZone = document.getElementById("activeZone");
+      const passiveZone = document.getElementById("passiveZone");
+      const feedback = document.getElementById("sortFeedback");
+
+      let correct = true;
+
+      activeZone.querySelectorAll(".dropped").forEach(item => {
+        if (item.dataset.type !== "active") correct = false;
+      });
+
+      passiveZone.querySelectorAll(".dropped").forEach(item => {
+        if (item.dataset.type !== "passive") correct = false;
+      });
+
+      const totalDropped =
+        activeZone.querySelectorAll(".dropped").length +
+        passiveZone.querySelectorAll(".dropped").length;
+
+      if (correct && totalDropped === 6) {
+        feedback.textContent = "Excellent! All sentences are sorted correctly.";
+        feedback.className = "feedback correct-text";
+        if (!feedback.dataset.done) {
+          updateScore(2);
+          feedback.dataset.done = "yes";
+        }
+      } else {
+        feedback.textContent = "Some sentences are in the wrong place. Check again.";
+        feedback.className = "feedback wrong-text";
+      }
+    }
+
+    function checkExit() {
+      const answer = normalize(document.getElementById("exitAnswer").value);
+      const feedback = document.getElementById("exitFeedback");
+      const accepted = [
+        "a new product will be launched by the company",
+        "a new product will be launched"
+      ];
+
+      if (accepted.includes(answer)) {
+        feedback.textContent = "Great job! That is correct.";
+        feedback.className = "feedback correct-text";
+        if (!feedback.dataset.done) {
+          updateScore(2);
+          feedback.dataset.done = "yes";
+        }
+      } else {
+        feedback.textContent = "Not quite. Remember: object + will be + past participle.";
+        feedback.className = "feedback wrong-text";
+      }
+    }
+  </script>
+</body>
+</html>
